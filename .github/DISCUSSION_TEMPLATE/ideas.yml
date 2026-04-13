@@ -1,0 +1,31 @@
+title: "[Idea] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to share? We'd love to hear it!
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: Describe your idea or feature request.
+      placeholder: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem it solves
+      description: What problem or pain point does this address?
+      placeholder: Describe the problem...
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you considered any other approaches?
+      placeholder: Any workarounds or alternatives...
+    validations:
+      required: false

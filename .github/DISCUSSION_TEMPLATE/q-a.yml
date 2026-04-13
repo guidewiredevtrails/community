@@ -1,0 +1,34 @@
+title: "[Q&A] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking a question! Please fill out the details below so the community can help you.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What do you need help with?
+      placeholder: Describe your question clearly...
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What have you already tried? Any relevant background?
+      placeholder: |
+        - What I tried: ...
+        - What I expected: ...
+        - What happened: ...
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment (if applicable)
+      description: Any relevant tools, versions, or setup details?
+      placeholder: "e.g., OS, language version, framework..."
+    validations:
+      required: false

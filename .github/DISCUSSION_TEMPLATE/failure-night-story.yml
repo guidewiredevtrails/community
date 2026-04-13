@@ -1,0 +1,35 @@
+title: "[Failure Night] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share your biggest hackathon fails, messiest bugs, and lessons learned! The best stories get awarded DC Coins.
+  - type: textarea
+    id: story
+    attributes:
+      label: The Story
+      description: What happened? Set the scene.
+      placeholder: Tell us about the fail...
+    validations:
+      required: true
+  - type: textarea
+    id: lesson
+    attributes:
+      label: What did you learn?
+      description: Every great failure has a lesson. What was yours?
+      placeholder: The takeaway...
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Fail severity
+      description: How bad was it?
+      options:
+        - "Mild - small oops"
+        - "Medium - took a while to recover"
+        - "Spicy - production was down"
+        - "Legendary - we don't talk about it"
+    validations:
+      required: true
